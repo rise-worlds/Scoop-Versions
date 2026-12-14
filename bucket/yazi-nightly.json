@@ -1,17 +1,17 @@
 {
-    "version": "e035fec",
+    "version": "0899718",
     "description": "⚡️ Blazing fast terminal file manager written in Rust, based on async I/O.",
     "homepage": "https://github.com/sxyazi/yazi",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/sxyazi/yazi/releases/download/nightly/yazi-x86_64-pc-windows-msvc.zip",
-            "hash": "a708a5d976551cd82dc21c681e8c30a6a7da8308a1d1ee4f03e4c6ccf2d70bbf",
+            "hash": "e35d2e81ef2198c578d955e2f768adc22ef739705c1d66cc09330339b973ee5c",
             "extract_dir": "yazi-x86_64-pc-windows-msvc"
         },
         "arm64": {
             "url": "https://github.com/sxyazi/yazi/releases/download/nightly/yazi-aarch64-pc-windows-msvc.zip",
-            "hash": "8e7dc17ffbe05524e662be301b7f290a484b687ddee3efe6683c62308d1a5a6c",
+            "hash": "d8b3c6c1f0fa3a1ebbe0c44217bd1f37ff646fb1873009e1d23dfb910f5073b1",
             "extract_dir": "yazi-aarch64-pc-windows-msvc"
         }
     },
