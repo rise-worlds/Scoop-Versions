@@ -1,10 +1,10 @@
 {
-    "version": "1798200037",
+    "version": "1798284721",
     "description": "Protects privacy and security when using Bit Torrent by blocking a list of potentially malicious peers.",
     "homepage": "https://www.ipfilter.app/",
     "license": "MIT",
     "url": "https://github.com/DavidMoore/ipfilter/releases/download/lists/ipfilter.zip",
-    "hash": "7d985953c6ebc2c4b25312db4f93b69c8d06e9f8d7f1fef500b2ca8a681bb8a5",
+    "hash": "5ca0f5b0369bdf252bfb252cdee97f3ec134cd16848298f2401ed9f741ae7e55",
     "checkver": {
         "script": "try { Get-Date (Invoke-RestMethod https://api.github.com/repositories/487352/releases/tags/lists).assets[0].updated_at -UFormat %s } catch { '' }",
         "regex": "\\A(\\d+)\\Z"
