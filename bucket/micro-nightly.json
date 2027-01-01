@@ -1,16 +1,16 @@
 {
-    "version": "nightly-2026-12-30",
+    "version": "nightly-2027-01-01",
     "description": "A terminal-based text editor that aims to be easy to use and intuitive, while also taking advantage of the full capabilities of modern terminals.",
     "homepage": "https://micro-editor.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/zyedidia/micro/releases/download/nightly/micro-nightly-win64.zip",
-            "hash": "5b14427f3f1374ed09e2d7c82ec46e109b4d1ab9f37ad07cb952e34e28844845"
+            "hash": "93f110a48efbf061497dcb0005a5849a1bd276cac2b4921abe134c819f32097c"
         },
         "32bit": {
             "url": "https://github.com/zyedidia/micro/releases/download/nightly/micro-nightly-win64.zip",
-            "hash": "5b14427f3f1374ed09e2d7c82ec46e109b4d1ab9f37ad07cb952e34e28844845"
+            "hash": "93f110a48efbf061497dcb0005a5849a1bd276cac2b4921abe134c819f32097c"
         }
     },
     "extract_dir": "micro-nightly",
